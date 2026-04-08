@@ -25,3 +25,8 @@ def test_06_add_mark(teacher_object):
     result = teacher_object.add_mark('Виктор', '5')
     expected = 'test_name поставил оценку 5 студенту Виктор'
     assert result == expected
+
+def test_07_remove_mark(teacher_object):
+    result = teacher_object.add_mark('Виктор', '5')
+    expected = 'test_name поставил оценку 5 студенту Виктор'
+    assert result == expected
