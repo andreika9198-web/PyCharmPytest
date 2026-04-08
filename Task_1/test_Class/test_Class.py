@@ -59,3 +59,9 @@ def test_13_add_mark(discipline_teacher_object):
     expected = """test_name поставил оценку 5 студенту Виктор
 Предмет: test_discipline"""
     assert result == expected
+
+def test_14_remove_mark(discipline_teacher_object):
+    result = discipline_teacher_object.remove_mark('Виктор', '5')
+    expected = """test_name удалил оценку 5 студенту Виктор
+Предмет: test_discipline"""
+    assert result == expected
