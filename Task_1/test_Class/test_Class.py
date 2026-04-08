@@ -15,3 +15,7 @@ def test_04_experience_setter(teacher_object):
     assert teacher_object.experience == '55'
     with pytest.raises(ValueError):
         teacher_object.experience = "Пять"
+
+def test_05_get_teacher_data(teacher_object):
+    expected = 'test_name, образование test_education, опыт работы test_experience года'
+    assert teacher_object.get_teacher_data() == expected
