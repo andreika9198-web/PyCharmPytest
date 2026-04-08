@@ -9,3 +9,15 @@ def teacher_class():
 @pytest.fixture()
 def teacher_object():
     return Teacher('test_name', 'test_education','test_experience')
+
+@pytest.fixture()
+def discipline_teacher_class():
+    return DisciplineTeacher
+
+@pytest.fixture()
+def discipline_teacher_object():
+    return DisciplineTeacher('test_name',
+                             'test_education',
+                             'test_experience',
+                             'test_discipline',
+                             'test_job_title')

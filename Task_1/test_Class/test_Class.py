@@ -35,3 +35,9 @@ def test_08_give_a_consultation(teacher_object):
     result = teacher_object.give_a_consultation('8a')
     expected = 'test_name провел консультацию в классе 8a'
     assert result == expected
+
+#Второй класс
+def test_09_discipline(discipline_teacher_object):
+    assert discipline_teacher_object.discipline == 'test_discipline'
+
+
