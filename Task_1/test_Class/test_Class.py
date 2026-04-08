@@ -1,4 +1,5 @@
 import pytest
+
 def test_01_name(teacher_object):
     assert teacher_object.name == 'test_name'
 
@@ -19,3 +20,8 @@ def test_04_experience_setter(teacher_object):
 def test_05_get_teacher_data(teacher_object):
     expected = 'test_name, образование test_education, опыт работы test_experience года'
     assert teacher_object.get_teacher_data() == expected
+
+def test_06_add_mark(teacher_object):
+    result = teacher_object.add_mark('Виктор', '5')
+    expected = 'test_name поставил оценку 5 студенту Виктор'
+    assert result == expected
