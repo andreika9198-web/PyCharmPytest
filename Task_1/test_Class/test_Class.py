@@ -1,3 +1,4 @@
+import pytest
 def test_01_name(teacher_object):
     assert teacher_object.name == 'test_name'
 
@@ -6,3 +7,11 @@ def test_02_education(teacher_object):
 
 def test_03_experience(teacher_object):
     assert teacher_object.experience == 'test_experience'
+
+def test_04_experience_setter(teacher_object):
+    teacher_object.experience = '55'
+    assert  teacher_object.experience == '55'
+    teacher_object.experience = '90'
+    assert teacher_object.experience == '55'
+    with pytest.raises(ValueError):
+        teacher_object.experience = "Пять"
