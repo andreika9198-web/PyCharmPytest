@@ -40,4 +40,7 @@ def test_08_give_a_consultation(teacher_object):
 def test_09_discipline(discipline_teacher_object):
     assert discipline_teacher_object.discipline == 'test_discipline'
 
+def test_10_job_title(discipline_teacher_object):
+    assert discipline_teacher_object.job_title == 'test_job_title'
+
 
