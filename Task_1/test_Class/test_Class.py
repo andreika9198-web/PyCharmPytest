@@ -49,3 +49,8 @@ def test_11_job_title_setter(discipline_teacher_object):
     discipline_teacher_object.job_title = 'Программист'
     assert discipline_teacher_object.job_title == 'Завуч'
 
+def test_12_get_teacher_data(discipline_teacher_object):
+    expected = """test_name, образование test_education, опыт работы test_experience года
+Предмет test_discipline должность test_job_title"""
+    assert discipline_teacher_object.get_teacher_data() == expected
+
