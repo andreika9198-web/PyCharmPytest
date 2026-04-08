@@ -54,3 +54,8 @@ def test_12_get_teacher_data(discipline_teacher_object):
 Предмет test_discipline должность test_job_title"""
     assert discipline_teacher_object.get_teacher_data() == expected
 
+def test_13_add_mark(discipline_teacher_object):
+    result = discipline_teacher_object.add_mark('Виктор', '5')
+    expected = """test_name поставил оценку 5 студенту Виктор
+Предмет: test_discipline"""
+    assert result == expected
