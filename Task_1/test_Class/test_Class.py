@@ -27,6 +27,11 @@ def test_06_add_mark(teacher_object):
     assert result == expected
 
 def test_07_remove_mark(teacher_object):
-    result = teacher_object.add_mark('Виктор', '5')
-    expected = 'test_name поставил оценку 5 студенту Виктор'
+    result = teacher_object.remove_mark('Виктор', '5')
+    expected = 'test_name удалил оценку 5 студенту Виктор'
+    assert result == expected
+
+def test_08_give_a_consultation(teacher_object):
+    result = teacher_object.give_a_consultation('8a')
+    expected = 'test_name провел консультацию в классе 8a'
     assert result == expected
