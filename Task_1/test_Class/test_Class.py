@@ -43,4 +43,9 @@ def test_09_discipline(discipline_teacher_object):
 def test_10_job_title(discipline_teacher_object):
     assert discipline_teacher_object.job_title == 'test_job_title'
 
+def test_11_job_title_setter(discipline_teacher_object):
+    discipline_teacher_object.job_title = 'Завуч'
+    assert discipline_teacher_object.job_title == 'Завуч'
+    discipline_teacher_object.job_title = 'Программист'
+    assert discipline_teacher_object.job_title == 'Завуч'
 

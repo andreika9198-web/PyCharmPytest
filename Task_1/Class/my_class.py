@@ -86,5 +86,4 @@ class DisciplineTeacher(Teacher):
         return  f'{base}\nПо предмету {self._discipline} как {self._job_title}'
 
 
-if __name__ == '__main__':
-    pass
+
